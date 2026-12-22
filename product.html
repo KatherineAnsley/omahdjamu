@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Detail Varian Jamu — Omah Djamu</title>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Montserrat:wght@400;500;600;700&family=Noto+Serif+TC:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- Decorative Rempah & Mega Mendung Background (well-spaced, non-overlapping) -->
+  <div class="rempah-bg" aria-hidden="true">
+    <img class="rempah-item rempah-padi" src="background%20img/BUAH%20beras.PNG" alt="">
+    <img class="rempah-item rempah-kapulaga" src="background%20img/BUAH%20kapulaga.PNG" alt="">
+    <img class="bg-mega-mendung mega-1" src="design%20product%20img/mega%20mendung.png" alt="">
+    <img class="bg-mega-mendung mega-2" src="design%20product%20img/mega%20mendung.png" alt="">
+    <img class="rempah-item rempah-asam" src="background%20img/BUAH%20asam%20jawa%20.PNG" alt="">
+    <img class="rempah-item rempah-jahe" src="background%20img/BUAH%20temulawak.PNG" alt="">
+  </div>
+
+  <header class="site-header">
+    <!-- Top Container Scroll-Synced Beras Kencur Runner -->
+    <div class="scroll-runner-bar" aria-hidden="true">
+      <div class="container">
+        <div class="scroll-runner-track" id="scroll-runner-track">
+          <div class="scroll-runner-line">
+            <div class="scroll-runner-fill" id="scroll-runner-fill"></div>
+          </div>
+          <div class="scroll-runner" id="scroll-runner">
+            <div class="scroll-runner-flip">
+              <img class="scroll-runner-img" src="design%20product%20img/Beras%20Kencur%20NENEK.PNG" alt="">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="container header-inner">
+      <a class="brand-link" href="home.html" aria-label="Omah Djamu">
+        <img class="brand-logo" src="img/logo%20omah%20djamu%20hc.svg" alt="Omah Djamu">
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="home.html#philosophy" id="nav-phil"></a>
+        <a href="home.html#VARIAN" class="active" id="nav-var"></a>
+        <a href="index.html" id="nav-match"></a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" id="btn-id" aria-pressed="true">ID</button>
+        <button type="button" id="btn-zh" aria-pressed="false">繁中</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="product-container">
+        <a class="back-link" href="home.html#VARIAN" id="back-link"></a>
+
+        <div id="product-detail"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="other-jamu-section">
+        <div class="section-head" style="margin-bottom: 28px;">
+          <span class="eyebrow" id="other-eyebrow"></span>
+          <h2 class="section-title" id="other-title"></h2>
+        </div>
+
+        <div class="other-jamu-grid" id="other-grid"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="product-container">
+        <div class="cta-strip" style="border-radius: 7px;">
+          <h2 id="cta-title"></h2>
+          <p id="cta-desc"></p>
+          <a class="btn btn-accent btn-expand" href="index.html" id="cta-btn"></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand-col">
+          <img class="footer-logo" src="img/logo%20omah%20djamu%20hc.svg" alt="Omah Djamu">
+          <p class="footer-tagline" id="foot-tagline">Secangkir jamu di OMAH DJAMU</p>
+          <p id="foot-sub"></p>
+        </div>
+        <div class="footer-contact-col">
+          <p class="footer-social-links">
+            <a href="https://instagram.com/omah_djamu" target="_blank" rel="noopener">IG @omah_djamu</a>
+            <span aria-hidden="true">·</span>
+            <a href="mailto:djamuo@gmail.com">djamuo@gmail.com</a>
+          </p>
+          <p class="footer-note" id="foot-note"></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p id="foot-copy">© 2026 OMAHDJAMU. Seluruh hak cipta dilindungi.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="jamu-data.js"></script>
+  <script>
+    (function () {
+      var COPY = {
+        id: {
+          brandSub: "Indonesia × Taiwan",
+          navPhil: "Our Philosophy",
+          navVar: "Variasi Jamu",
+          navMatch: "JAMU UNTUKKU",
+          back: "← Kembali ke Semua Variasi Jamu",
+
+          descTitle: "Penjelasan Produk",
+          benefitsTitle: "Manfaat Menurut Kepercayaan Masyarakat",
+          ingredientsTitle: "Bahan-Bahan (Komposisi)",
+          detailsTitle: "Detail Racikan",
+
+          lblTaste: "Profil Rasa",
+          lblOrigin: "Asal Tradisi",
+          lblFeature: "Ciri Khas",
+          lblServing: "Saran Penyajian",
+          lblStorage: "Penyimpanan",
+          lblSize: "Ukuran Botol",
+
+          otherEyebrow: "JELAJAHI LAINNYA",
+          otherTitle: "Variasi Jamu Omah Djamu Lainnya",
+
+          ctaTitle: "Ingin tahu apakah varian ini paling cocok untukmu?",
+          ctaDesc: "Coba tes singkat 5 langkah kami untuk mencocokkan jamu dengan kebutuhan tubuh dan seleramu.",
+          ctaBtn: "JAMU UNTUKKU",
+
+          footSub: "Memperkenalkan budaya minum Jamu Indonesia ke Taiwan.",
+          footNote: "Informasi pada halaman ini menjelaskan tradisi, rasa, dan kegunaan jamu secara turun-temurun serta bukan merupakan saran medis. Konsultasikan dengan dokter apabila sedang hamil, menyusui, atau menjalani pengobatan rutin."
+        },
+        zh: {
+          brandSub: "歐瑪嘉姆",
+          navPhil: "品牌理念",
+          navVar: "五款 Jamu 風味",
+          navMatch: "專屬 Jamu 配對",
+          back: "← 返回五款經典 Jamu",
+
+          descTitle: "飲品介紹",
+          benefitsTitle: "傳統認知的功效",
+          ingredientsTitle: "主要原料",
+          detailsTitle: "風味與特色資訊",
+
+          lblTaste: "風味特色",
+          lblOrigin: "文化起源",
+          lblFeature: "外觀與質地",
+          lblServing: "建議喝法",
+          lblStorage: "保存方式",
+          lblSize: "容量規格",
+
+          otherEyebrow: "探索更多風味",
+          otherTitle: "其他 Omah Djamu 經典系列",
+
+          ctaTitle: "想知道這一款是不是最適合你的 Jamu？",
+          ctaDesc: "花一分鐘回答 5 個小問題，依你的體質需求與口味偏好找出專屬推薦。",
+          ctaBtn: "JAMU UNTUKKU · 開始測驗",
+
+          footSub: "向台灣朋友介紹印尼傳統草本飲品 Jamu 文化。",
+          footNote: "本網站內容為印尼傳統草本文化、風味與民間使用經驗之介紹，並非醫療建議。孕婦、哺乳期婦女、固定服藥或身體不適者，飲用前請先諮詢專業醫師。"
+        }
+      };
+
+      var params = new URLSearchParams(window.location.search);
+      var currentId = params.get("id") || "beras-kencur";
+      var item = window.OMAH_DJAMU.findJamu(currentId);
+      var lang = window.OMAH_DJAMU.getLang();
+
+      function render() {
+        var c = COPY[lang];
+        var d = lang === "zh" ? item.zhData : item.idData;
+        var mainName = lang === "zh" ? item.zhName : item.name;
+        var altName = lang === "zh" ? item.name : item.zhName;
+
+        document.documentElement.lang = lang === "zh" ? "zh-Hant" : "id";
+        document.title = mainName + " — Omah Djamu";
+
+        document.getElementById("btn-id").setAttribute("aria-pressed", lang === "id");
+        document.getElementById("btn-zh").setAttribute("aria-pressed", lang === "zh");
+
+        document.getElementById("nav-phil").textContent = c.navPhil;
+        document.getElementById("nav-var").textContent = c.navVar;
+        document.getElementById("nav-match").textContent = c.navMatch;
+        document.getElementById("back-link").textContent = c.back;
+
+        document.getElementById("product-detail").innerHTML =
+          /* Top Row: 40% Foto (segaris kiri Box 1) + 60% Penjelasan (segaris kanan Box 4) */
+          '<div class="product-detail">' +
+          '<div class="product-media">' +
+          '<img src="' + item.img + '" alt="' + item.name + ' (' + item.zhName + ')">' +
+          '<div class="product-meta-row">' +
+          '<span class="meta-pill blue">' + d.category + '</span>' +
+          '<span class="meta-pill">' + c.lblSize + ': ' + item.size + '</span>' +
+          '</div>' +
+          '</div>' +
+          '<div class="product-info">' +
+          '<h1>' + mainName + '</h1>' +
+          '<p class="product-alt-name">' + altName + '</p>' +
+          '<p class="product-poetic">' + d.tagline + '</p>' +
+
+          '<div class="info-block">' +
+          '<h2>' + c.descTitle + '</h2>' +
+          '<p>' + d.description + '</p>' +
+          '</div>' +
+
+          '<div class="info-block highlight">' +
+          '<h2>' + c.benefitsTitle + '</h2>' +
+          '<p>' + d.benefits + '</p>' +
+          '</div>' +
+
+          '<div class="info-block">' +
+          '<h2>' + c.ingredientsTitle + '</h2>' +
+          '<p>' + d.ingredients + '</p>' +
+          '</div>' +
+          '</div>' +
+          '</div>' +
+
+          /* Detail Racikan: 4 sharp horizontal boxes (90% container width), segaris dengan foto & penjelasan */
+          '<h2 class="product-details-heading">' + c.detailsTitle + '</h2>' +
+          '<div class="result-specs-grid" style="margin-bottom: 0;">' +
+          '<div class="result-spec-card">' +
+          '<h3>' + c.lblTaste + '</h3>' +
+          '<p>' + d.taste + '</p>' +
+          '</div>' +
+          '<div class="result-spec-card">' +
+          '<h3>' + c.lblOrigin + '</h3>' +
+          '<p>' + d.origin + '</p>' +
+          '</div>' +
+          '<div class="result-spec-card">' +
+          '<h3>' + c.lblFeature + '</h3>' +
+          '<p>' + d.characteristic + '</p>' +
+          '</div>' +
+          '<div class="result-spec-card">' +
+          '<h3>' + c.lblServing + '</h3>' +
+          '<p>' + d.serving + '</p>' +
+          '</div>' +
+          '</div>' +
+
+          /* Penyimpanan: gaya result-tip di bawah 4 box */
+          '<div class="product-storage-tip">' +
+          '<strong>' + c.lblStorage + '</strong>' +
+          '<p>' + window.OMAH_DJAMU.STORAGE_TEXT[lang] + '</p>' +
+          '</div>';
+
+        document.getElementById("other-eyebrow").textContent = c.otherEyebrow;
+        document.getElementById("other-title").textContent = c.otherTitle;
+
+        var others = window.OMAH_DJAMU.JAMU_LIST.filter(function (x) { return x.id !== item.id; });
+        document.getElementById("other-grid").innerHTML = others.map(function (o) {
+          var od = lang === "zh" ? o.zhData : o.idData;
+          var oMain = lang === "zh" ? o.zhName : o.name;
+          return (
+            '<a class="mini-jamu-card" href="product.html?id=' + o.id + '">' +
+            '<img src="' + o.img + '" alt="' + o.name + '">' +
+            '<strong>' + oMain + '</strong>' +
+            '<span>' + od.tagline + '</span>' +
+            '</a>'
+          );
+        }).join("");
+
+        document.getElementById("cta-title").textContent = c.ctaTitle;
+        document.getElementById("cta-desc").textContent = c.ctaDesc;
+        document.getElementById("cta-btn").textContent = c.ctaBtn;
+
+        document.getElementById("foot-tagline").textContent = lang === "zh" ? "Secangkir jamu di OMAH DJAMU · 在 OMAH DJAMU 品嚐一杯草本 Jamu" : "Secangkir jamu di OMAH DJAMU";
+        document.getElementById("foot-sub").textContent = c.footSub;
+        document.getElementById("foot-note").textContent = c.footNote;
+        document.getElementById("foot-copy").textContent = lang === "zh" ? "© 2026 OMAHDJAMU. 保留所有權利。" : "© 2026 OMAHDJAMU. Seluruh hak cipta dilindungi.";
+      }
+
+      function setLang(next) {
+        lang = next;
+        window.OMAH_DJAMU.saveLang(next);
+        render();
+      }
+
+      document.getElementById("btn-id").addEventListener("click", function () { setLang("id"); });
+      document.getElementById("btn-zh").addEventListener("click", function () { setLang("zh"); });
+
+      render();
+      window.OMAH_DJAMU.initScrollRunner();
+    })();
+  </script>
+</body>
+
+</html>
