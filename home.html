@@ -328,23 +328,12 @@
             window.OMAH_DJAMU.spriteImgHtml(BUAH[item.buahKeys[1]], 74, "", "") +
             '</div>';
 
-          var nenekHtml =
-            '<div class="jamu-nenek-wrap">' +
-            window.OMAH_DJAMU.spriteImgHtml(item.nenek, item.nenek.targetW, "", item.name) +
-            '</div>';
-
-          var taglineHtml =
-            '<div class="jamu-tagline-mask">' +
-            '<img class="jamu-tagline-img" src="' + item.taglineImg + '" alt="' + item.name + ' tagline">' +
-            '</div>';
-
           return (
             '<a class="jamu-card" href="product.html?id=' + item.id + '">' +
             '<div class="jamu-card-img">' +
             leftSpiceHtml +
             rightSpiceHtml +
-            nenekHtml +
-            taglineHtml +
+            '<img src="' + item.img + '" alt="' + item.name + '" style="max-width:100%;max-height:100%;object-fit:contain;">' +
             '</div>' +
             '<p class="jamu-card-label">' + label + '</p>' +
             '<h3 class="jamu-card-title">' + mainName + '</h3>' +

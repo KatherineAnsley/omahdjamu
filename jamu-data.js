@@ -7,13 +7,13 @@
 (function (window) {
   /* Measured content bounding boxes (center cx/cy & width span sx) for 4096x3072 PNGs */
   var BUAH_SPRITES = {
-    beras:     { src: "background%20img/BUAH%20beras.PNG",          cx: 29,   cy: 30.5, sx: 0.48 },
-    asam:      { src: "background%20img/BUAH%20asam%20jawa%20.PNG", cx: 22,   cy: 72.5, sx: 0.34 },
-    kunyit:    { src: "background%20img/BUAH%20kunyit.PNG",         cx: 60.5, cy: 73.5, sx: 0.39 },
-    temulawak: { src: "background%20img/BUAH%20temulawak.PNG",      cx: 78.5, cy: 76.5, sx: 0.25 },
-    sereh:     { src: "background%20img/BUAH%20sereh.PNG",          cx: 65,   cy: 44.5, sx: 0.44 },
-    cabe:      { src: "background%20img/BUAH%20cabe%20puyang.PNG",  cx: 73.5, cy: 73,   sx: 0.31 },
-    kapulaga:  { src: "background%20img/BUAH%20kapulaga.PNG",       cx: 82,   cy: 28.5, sx: 0.30 }
+    beras: { src: "background%20img/BUAH%20beras.PNG", cx: 29, cy: 30.5, sx: 0.48 },
+    asam: { src: "background%20img/BUAH%20asam%20jawa%20.PNG", cx: 22, cy: 72.5, sx: 0.34 },
+    kunyit: { src: "background%20img/BUAH%20kunyit.PNG", cx: 60.5, cy: 73.5, sx: 0.39 },
+    temulawak: { src: "background%20img/BUAH%20temulawak.PNG", cx: 78.5, cy: 76.5, sx: 0.25 },
+    sereh: { src: "background%20img/BUAH%20sereh.PNG", cx: 65, cy: 44.5, sx: 0.44 },
+    cabe: { src: "background%20img/BUAH%20cabe%20puyang.PNG", cx: 73.5, cy: 73, sx: 0.31 },
+    kapulaga: { src: "background%20img/BUAH%20kapulaga.PNG", cx: 82, cy: 28.5, sx: 0.30 }
   };
 
   var JAMU_LIST = [
@@ -21,8 +21,8 @@
       id: "beras-kencur",
       name: "Beras Kencur",
       zhName: "米香暖語",
-      img: "img/beras-kencur.webp",
-      nenek:   { src: "design%20product%20img/Beras%20Kencur%20NENEK.PNG",  cx: 45,   cy: 37,   sx: 0.52, targetW: 242 },
+      img: "mockup/Mockup%20Beras%20Kencur.png",
+      nenek: { src: "design%20product%20img/Beras%20Kencur%20NENEK.PNG", cx: 45, cy: 37, sx: 0.52, targetW: 242 },
       taglineImg: "design%20product%20img/beras%20kencur%20tagline.PNG",
       buahKeys: ["beras", "asam", "beras"],
       size: "350 ml",
@@ -64,11 +64,11 @@
       id: "kunyit-asam",
       name: "Kunyit Asam",
       zhName: "金黃酸甜",
-      img: "img/kunyit-asam.webp",
-      nenek:   { src: "design%20product%20img/Kunyit%20Asam%20NENEK.PNG",   cx: 69,   cy: 65,   sx: 0.50, targetW: 215 },
+      img: "mockup/Mockup%20Kunyit%20Asam.png",
+      nenek: { src: "design%20product%20img/Kunyit%20Asam%20NENEK.PNG", cx: 69, cy: 65, sx: 0.50, targetW: 215 },
       taglineImg: "design%20product%20img/kunyit%20asam%20tagline.PNG",
       buahKeys: ["kunyit", "asam", "kunyit"],
-      size: "150 ml",
+      size: "350 ml",
       accent: "#EDA22E",
       concerns: ["period"],
       flavors: ["sour", "sweet"],
@@ -107,8 +107,8 @@
       id: "temulawak",
       name: "Temulawak",
       zhName: "爪哇醇香",
-      img: "img/temulawak.webp",
-      nenek:   { src: "design%20product%20img/Temulawak%20NENEK.PNG",       cx: 74,   cy: 57.5, sx: 0.44, targetW: 186 },
+      img: "mockup/Mockup%20Temulawak%20Herbal.png",
+      nenek: { src: "design%20product%20img/Temulawak%20NENEK.PNG", cx: 74, cy: 57.5, sx: 0.44, targetW: 186 },
       taglineImg: "design%20product%20img/temulawak%20tagline.PNG",
       buahKeys: ["temulawak", "sereh", "kunyit"],
       size: "350 ml",
@@ -150,11 +150,11 @@
       id: "cabe-puyang",
       name: "Cabe Puyang",
       zhName: "辛香熱浪",
-      img: "img/cabe-puyang.webp",
-      nenek:   { src: "design%20product%20img/Cabe%20puyang%20NENEK.PNG",   cx: 46.5, cy: 41.5, sx: 0.61, targetW: 244 },
+      img: "mockup/Mockup%20Cabe%20Puyang.png",
+      nenek: { src: "design%20product%20img/Cabe%20puyang%20NENEK.PNG", cx: 46.5, cy: 41.5, sx: 0.61, targetW: 244 },
       taglineImg: "design%20product%20img/cabe%20puyang%20tagline.PNG",
       buahKeys: ["cabe", "kunyit", "sereh"],
-      size: "350 ml",
+      size: "150 ml",
       accent: "#791313",
       concerns: ["ache"],
       flavors: ["spicy", "sweet", "bitter"],
@@ -193,8 +193,8 @@
       id: "galian-singset",
       name: "Galian Singset",
       zhName: "南洋香遇",
-      img: "img/galian-singset.webp",
-      nenek:   { src: "design%20product%20img/Galian%20Singset%20NENEK.%20PNG", cx: 45.5, cy: 38.5, sx: 0.37, targetW: 168 },
+      img: "mockup/Mockup%20Galian%20Singset.png",
+      nenek: { src: "design%20product%20img/Galian%20Singset%20NENEK.%20PNG", cx: 45.5, cy: 38.5, sx: 0.37, targetW: 168 },
       taglineImg: "design%20product%20img/galian%20singset%20tagline.PNG",
       buahKeys: ["kapulaga", "kunyit", "asam"],
       size: "150 ml",
@@ -243,7 +243,7 @@
     try {
       var saved = localStorage.getItem("omahdjamu-lang");
       if (saved === "id" || saved === "zh") return saved;
-    } catch (e) {}
+    } catch (e) { }
     var nav = (navigator.language || "").toLowerCase();
     return nav.indexOf("zh") === 0 ? "zh" : "id";
   }
@@ -251,7 +251,7 @@
   function saveLang(lang) {
     try {
       localStorage.setItem("omahdjamu-lang", lang);
-    } catch (e) {}
+    } catch (e) { }
   }
 
   function findJamu(id) {
@@ -318,9 +318,9 @@
     var keys = ["beras", "kunyit", "asam", "kapulaga"];
     var offsets = [
       { dx: -74, dy: -56, rot: -16 },
-      { dx:  74, dy: -58, rot:  14 },
-      { dx: -44, dy: -82, rot:  10 },
-      { dx:  46, dy: -80, rot: -12 }
+      { dx: 74, dy: -58, rot: 14 },
+      { dx: -44, dy: -82, rot: 10 },
+      { dx: 46, dy: -80, rot: -12 }
     ];
     var wrap = document.createElement("div");
     wrap.className = "spice-pop-layer";
